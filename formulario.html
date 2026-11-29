@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação de Produto</title>
+    <meta name="description" content="Formulário de avaliação de produto">
+    <meta name="author" content="Morone Ferreira">
+    <link rel="stylesheet"  href="estilos/formulario.css">
+    <script src="scripts/formulario.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Avaliação de Produto</h1>
+    </header>
+    <main>
+        <form method="get" action="avaliacao.html">
+
+            <div class="campo">
+                <label for="produto">Nome do Produto *</label>
+                <select id="produto" name="produto" required>
+                    <option value="" disabled selected>selecione um produto...</option>
+
+
+                </select>
+            </div>
+            <fieldset class="campo">
+                <legend>Classificação Geral*</legend>
+                <div class="estrelas">
+                    <label><input type="radio" id="estrela1" name="classificacao" value="1" required> ☆ 1</label>
+                    <label><input type="radio" id="estrela2" name="classificacao" value="2" required> ☆ 2</label>
+                    <label><input type="radio" id="estrela3" name="classificacao" value="3" required> ☆ 3</label>
+                    <label><input type="radio" id="estrela4" name="classificacao" value="4" required> ☆ 4</label>
+                    <label><input type="radio" id="estrela5" name="classificacao" value="5" required> ☆ 5</label>
+                    
+                </div>
+            </fieldset>
+            <div class="campo">
+                <label for="data-instalacao">Data de Instalação *</label>
+                <input type="date" id="data-instalacao" name="data-instalacao" required>
+            </div>
+            <fieldset class="campo">
+                <legend>Quais recursos você achou úteis? <span class="opcional">(Marque todos que se aplicam)</span></legend>
+                <label><input type="checkbox" id="recurso-durabilidade" name="recursos" value="durabilidade"> Durabilidade</label>
+                <label><input type="checkbox" id="recurso-facilidade" name="recursos" value="facilidade"> Facilidade de Uso</label>
+                <label><input type="checkbox" id="recurso-desempenho" name="recursos" value="desempenho"> Desempenho</label>
+                <label><input type="checkbox" id="recurso-design" name="recursos" value="design"> Design</label>
+            </fieldset>
+            <div class="campo">
+                <label for="avaliacao">Avaliação Escrita</label>
+                <textarea id="avaliacao" name="avaliacao" rows="5" placeholder="Conte sua experiência com o produto..."></textarea>
+            </div>
+
+            <div class="campo">
+                <label for="usuario">Nome de Usuário</label>
+                <input type="text" id="usuario" name="usuario">
+            </div>
+
+            <input type="submit" value="Enviar Avaliação">
+            
+        </form>
+
+    </main>
+    <footer>
+        <p>&copy; <span id="ano-atual"></span> Morone Ferreira - Brasil</p>
+    <p id="ultima-modificacao"></p>
+
+    </footer>
+    
+</body>
+</html>

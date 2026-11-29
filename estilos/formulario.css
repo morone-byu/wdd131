@@ -1,0 +1,60 @@
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.campo {
+    margin-bottom: 1.2rem;
+
+}
+
+.campo label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.4rem;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+fieldset.campo label {
+    display: block;
+    font-weight: normal;
+    margin-bottom: 0.3rem;
+}
+
+fieldset.campo input {
+    width: auto;
+    margin-right: 0.5rem;
+}
+
+input[type="submit"] {
+    background-color: #2a4d69;
+    color: white;
+    border: none;
+    padding: 0.8rem;
+    width: 100%;
+    font-size: 1.1rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #1d3549;
+}
+
+.opcional {
+    font-weight: normal;
+    font-style: italic;
+    font-size: 0.9rem;
+}
