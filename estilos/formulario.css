@@ -58,3 +58,19 @@ input[type="submit"]:hover {
     font-style: italic;
     font-size: 0.9rem;
 }
+
+@media (max-width: 600px) {
+    form {
+        padding: 1rem;
+    }
+
+    .campo input,
+    .campo select,
+    .campo textarea {
+        font-size: 1rem;
+    }
+
+    input[type="submit"] {
+        font-size: 1rem;
+    }
+}

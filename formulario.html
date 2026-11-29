@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Avaliação de Produto</title>
-    <meta name="description" content="Formulário de avaliação de produto">
+    <meta name="description" content="Avalie os produtos da nossa loja, compartilhe sua experiência e ajude outros clientes a escolher o melhor produto.">
     <meta name="author" content="Morone Ferreira">
     <link rel="stylesheet"  href="estilos/formulario.css">
     <script src="scripts/formulario.js" defer></script>
@@ -27,11 +27,20 @@
             <fieldset class="campo">
                 <legend>Classificação Geral*</legend>
                 <div class="estrelas">
-                    <label><input type="radio" id="estrela1" name="classificacao" value="1" required> ☆ 1</label>
-                    <label><input type="radio" id="estrela2" name="classificacao" value="2" required> ☆ 2</label>
-                    <label><input type="radio" id="estrela3" name="classificacao" value="3" required> ☆ 3</label>
-                    <label><input type="radio" id="estrela4" name="classificacao" value="4" required> ☆ 4</label>
-                    <label><input type="radio" id="estrela5" name="classificacao" value="5" required> ☆ 5</label>
+                    <input type="radio" id="estrela1" name="classificacao" value="1" required>
+                    <label for="estrela1">☆ 1</label>
+
+                    <input type="radio" id="estrela2" name="classificacao" value="2" required>
+                    <label for="estrela2">☆ 2</label>
+                    
+                    <input type="radio" id="estrela3" name="classificacao" value="3" required>
+                    <label for="estrela3">☆ 3</label>
+                    
+                    <input type="radio" id="estrela4" name="classificacao" value="4" required>
+                    <label for="estrela4">☆ 4</label>
+                    
+                    <input type="radio" id="estrela5" name="classificacao" value="5" required>
+                    <label for="estrela5">☆ 5</label>
                     
                 </div>
             </fieldset>
@@ -41,10 +50,19 @@
             </div>
             <fieldset class="campo">
                 <legend>Quais recursos você achou úteis? <span class="opcional">(Marque todos que se aplicam)</span></legend>
-                <label><input type="checkbox" id="recurso-durabilidade" name="recursos" value="durabilidade"> Durabilidade</label>
-                <label><input type="checkbox" id="recurso-facilidade" name="recursos" value="facilidade"> Facilidade de Uso</label>
-                <label><input type="checkbox" id="recurso-desempenho" name="recursos" value="desempenho"> Desempenho</label>
-                <label><input type="checkbox" id="recurso-design" name="recursos" value="design"> Design</label>
+
+                <input type="checkbox" id="recurso-durabilidade" name="recursos" value="durabilidade">
+                <label for="recurso-durabilidade">Durabilidade</label>
+
+                <input type="checkbox" id="recurso-facilidade" name="recursos" value="facilidade">
+                <label for="recurso-facilidade">Facilidade de Uso</label>
+
+                <input type="checkbox" id="recurso-desempenho" name="recursos" value="desempenho">
+                <label for="recurso-desempenho">Desempenho</label>
+
+                <input type="checkbox" id="recurso-design" name="recursos" value="design">
+                <label for="recurso-design">Design</label>
+
             </fieldset>
             <div class="campo">
                 <label for="avaliacao">Avaliação Escrita</label>
